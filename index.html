@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система бібліотеки</title>
+    <link rel="stylesheet" href="./stule.css">
+</head>
+
+<body>
+    <header>
+        <h1>Система бібліотеки</h1>
+    </header>
+
+    <nav>
+        <a href="#book">Book</a>
+        <a href="#visitors">Visitors</a>
+    </nav>
+
+    <main>
+
+        <!-- КНИГИ -->
+        <section id="book">
+            <h2>робота з книгами</h2>
+
+            <input id="bookName" type="text" placeholder="назва книги">
+            <input id="bookAuthor" type="text" placeholder="автор">
+            <input id="bookCount" type="number" placeholder="кількість">
+            <button id="addBook">додати книгу</button>
+
+            <table id="bookTable">
+                <tr>
+                    <th>назва</th>
+                    <th>автор</th>
+                    <th>кількість</th>
+                    <th>дії</th>
+                </tr>
+
+                <!-- стартові дані -->
+                <tr>
+                    <td>Кобзар</td>
+                    <td>Тарас Шевченко</td>
+                    <td>5</td>
+                    <td></td>
+                </tr>
+
+                <tr>
+                    <td>Лісова пісня</td>
+                    <td>Леся Українка</td>
+                    <td>3</td>
+                    <td></td>
+                </tr>
+            </table>
+        </section>
+
+
+        <!-- ВІДВІДУВАЧІ -->
+        <section id="visitors">
+            <h2>робота з відвідувачами</h2>
+
+            <input id="visitorName" type="text" placeholder="імя">
+            <input id="visitorPhone" type="text" placeholder="телефон">
+            <button id="addVisitor">додати</button>
+
+            <table id="visitorTable">
+                <tr>
+                    <th>Id</th>
+                    <th>імя</th>
+                    <th>телефон</th>
+                    <th>дії</th>
+                </tr>
+
+                <!-- стартові дані -->
+                <tr>
+                    <td>1</td>
+                    <td>Леся Українка</td>
+                    <td>09854656645</td>
+                    <td></td>
+                </tr>
+            </table>
+        </section>
+        <section id="cards">
+            <h2>робота з картками</h2>
+
+            <input id="cardVisitor" type="text" placeholder="імя відвідувача">
+            <input id="cardBook" type="text" placeholder="назва книги">
+            <button id="giveBook">видати книгу</button>
+            <button id="returnBook">повернути книгу</button>
+
+            <table id="cardsTable">
+                <tr>
+                    <th>відвідувач</th>
+                    <th>книга</th>
+                    <th>статус</th>
+                </tr>
+            </table>
+        </section>
+
+        <section id="stats">
+            <h2>статистика</h2>
+            <button id="showStats">показати</button>
+            <p id="statsResult"></p>
+        </section>
+
+    </main>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
